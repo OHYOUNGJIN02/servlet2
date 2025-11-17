@@ -19,3 +19,12 @@ BoardServlet:
     GET:
         모든 Board객체들을 조회
         응답: Board 리스트를 JSON으로 응답
+
+
+        //만드는 순서
+
+        1. Board
+        2. BoardRepositry
+        3. Response
+        4. BoardServlet
+        5. EncodingFilter
